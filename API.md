@@ -4,8 +4,7 @@ It's actually very easy. There are two methods that you can use to obtain info f
 
 First, you'll have to get the API class of Statz:
 
-`
-    Plugin statz = Bukkit.getServer().getPluginManager().getPlugin("Statz");
+`    Plugin statz = Bukkit.getServer().getPluginManager().getPlugin("Statz");
     
     if (statz != null && statz.isEnabled()) {
     StatzAPI api = statz.getStatzAPI();
