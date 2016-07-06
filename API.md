@@ -3,6 +3,7 @@ You're probably a developer and you want to know how Statz works and how to obta
 It's actually very easy. There are two methods that you can use to obtain info from players via Stats.
 
 First, you'll have to get the API class of Statz:
+
 `
 Plugin statz = Bukkit.getServer().getPluginManager().getPlugin("Statz");
 
