@@ -6,7 +6,8 @@ Statz records quite a bit of data, as can be seen [here](https://www.spigotmc.or
   
 Table of contents:
 * Data stored in Statz's database
-* Data not stored in Statz's database, but retrievable by Statz
+* Data not stored in Statz's database, but retrievable by Statz  
+
 
 
 ***
