@@ -4,12 +4,12 @@ Table of contents:
 * Data stored in Statz's database
 * Data not stored in Statz's database, but retrievable by Statz  
 
-
-
 ***
 # Data stored in Statz's database
 
+Statz records a multitude of different datasets and arranges them in tables. For example, Statz has a table called 'statz_distance_travelled' that contains all info about the ways players travel. Every table will be discussed here.
 
+## Statz_blocks_broken
 
 
 
