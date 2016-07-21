@@ -22,6 +22,15 @@ Lastly, the DATAVALUE column stores the extra data that is sometimes associated 
 ## statz_blocks_placed
 This table has exactly the same columns as **_statz_blocks_broken_**, but is associated with placed blocks instead of broken ones.
 
+## statz_damage_taken
+This table holds info about players that took damage in some way or form. It has 4 columns (excluding the id column): _uuid_, _value_, _world_ and _cause_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the amount of damage a player has taken.   
+The WORLD column stores on what world the damage was taken by the player.  
+The CAUSE column stores in what way the player was hurt. It can take any of the following forms: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html.
+   
+
+
 
 
 ***
