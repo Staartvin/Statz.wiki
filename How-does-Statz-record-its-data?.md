@@ -1,7 +1,10 @@
 Statz records quite a bit of data, as can be seen [here](https://www.spigotmc.org/resources/statz.25969/). To make sure this data is properly stored and easy and efficient to retrieve, Statz uses either [SQLite](https://www.sqlite.org/) or [MySQL](https://www.mysql.com/) (depending on the choice of the configuration options). Since this page is not meant for an introductory course on SQL and database, I'll provide you a link to a tutorial on the internet: http://www.sqlcourse.com/intro.html.
-&nbsp;
-&nbsp;
-&nbsp;
+
+\\
+\\
+\\
+
+
 Table of contents:
 * Data stored in Statz's database
 * Data not stored in Statz's database, but retrievable by Statz
