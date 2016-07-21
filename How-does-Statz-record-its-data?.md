@@ -19,6 +19,9 @@ Penultimately, the TYPEID column stores the id of the block that was broken. For
  
 Lastly, the DATAVALUE column stores the extra data that is sometimes associated with the broken block. For example, a torch does not have a data value, but wool (id 35) has a data value for each color (white wool has data value 0, while black wool has data value 15).
 
+## statz_blocks_placed
+This table has exactly the same columns as **_statz_blocks_broken_**, but is associated with placed blocks instead of broken ones.
+
 
 
 ***
