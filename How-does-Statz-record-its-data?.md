@@ -7,9 +7,10 @@ Table of contents:
 ***
 # Data stored in Statz's database
 
-Statz records a multitude of different datasets and arranges them in tables. For example, Statz has a table called 'statz_distance_travelled' that contains all info about the ways players travel. Every table will be discussed here.
+Statz records a multitude of different datasets and arranges them in tables. For example, Statz has a table called 'statz_distance_travelled' that contains all info about the ways players travel. Every table will be discussed here. Every table consists of columns that hold specific info about an action. The identifier and info stored by each column vary over tables, but every table has at least an _id_ column that will track the changes across the table.
 
-## Statz_blocks_broken
+## statz_blocks_broken
+This table holds all info about the blocks a player has broken. It has 5 columns (excluding the 
 
 
 
