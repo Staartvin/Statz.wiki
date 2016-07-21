@@ -29,6 +29,25 @@ The VALUE column stores the amount of damage a player has taken.
 The WORLD column stores on what world the damage was taken by the player.  
 The CAUSE column stores in what way the player was hurt. It can take any of the following forms: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html.
    
+## statz_deaths
+The deaths table is used to store info regarding the deaths of any player on the server. It has 3 columns (excluding the id column): _uuid_, _value_ and _world_.
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores how many times a player has died.
+The WORLD column stores on what world the player has died.
+
+## statz_distance_travelled
+This table consists of data used to track the movement of players. It has 4 columns (excluding the id column): _uuid_, _value_, _world_ and _moveType_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores how far a player has travelled.
+The WORLD column stores on what world the player travelled.
+The MOVETYPE column stores in what way the player travelled. This can either be: 
+* BOAT
+* FLY
+* MINECART
+* PIG
+* PIG IN MINECART
+* HORSE
+* HORSE IN MINECART
 
 
 
