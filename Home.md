@@ -1,3 +1,6 @@
 # Welcome
 Welcome to the Statz wiki! You've probably come here for help. 
 See the sidebar for some useful links.
+
+For quick links:
+- To see a list of commands and permissions, [click here](https://github.com/Staartvin/Statz/wiki/Commands-and-Permissions).
