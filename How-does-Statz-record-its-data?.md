@@ -143,5 +143,64 @@ This table holds info about the name and UUID of a player. It has 2 columns (exc
 The UUID column stores, coincidentally, the UUID of the player.   
 The PLAYERNAME column stores the name of the player (with a specific UUID) when it joined the server.
 
+## teleports
+This table holds info about players that teleported. It has 5 columns (excluding the id column): _uuid_, _value_, _world_, _destWorld_ and _cause_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the number of times a player has teleported.
+The WORLD column stores what world the player teleported from.
+The DESTWORLD column stores what world the player teleported to.
+The CAUSE column stores what the cause was of the teleport. It the cause was unknown, UNKNOWN will be provided as cause.
+
+## time_played
+This table holds info about the time players played on the server. It has 3 columns (excluding the id column): _uuid_, _value_ and _world_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the number of minutes a player has been online.
+The WORLD column stores on what world the player has played for x minutes.
+
+## times_kicked
+This table holds info about players that were kicked. It has 4 columns (excluding the id column): _uuid_, _value_, _world_ and _reason_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the number of times a player has been kicked.
+The WORLD column stores what world the player was kicked.
+The REASON column stores what the specified reason was for the kick. If no reason was provided by the 'kicker', the reason will be 'Kicked from server.'.
+
+## times_shorn
+This table holds info about players that have shorn sheep. It has 3 columns (excluding the id column): _uuid_, _value_ and _world_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the number of times a player has shorn a sheep.
+The WORLD column stores on what world the player has shorn a sheep.
+
+## tools_broken
+This table holds info about players that broke their tools. It has 4 columns (excluding the id column): _uuid_, _value_, _world_ and _item_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the number of times a player has broken a type of tool.
+The WORLD column stores on what world the player has broken the tool.
+The ITEM column stores what tool was broken.
+
+## villager_trades
+This table holds info about players that traded with villagers. It has 4 columns (excluding the id column): _uuid_, _value_, _world_ and _trade_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the number of times a player has traded with a villager.
+The WORLD column stores on what world the player has performed the traded.
+The TRADE column stores what item the player received from the villager.
+
+## votes
+This table holds info about players that voted via Votifier or NuVotifier. It has 2 columns (excluding the id column): _uuid_ and _value_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the number of times a player has voted for the server.
+
+## worlds_changed
+This table holds info about players that changed worlds (via portals or commands). It has 4 columns (excluding the id column): _uuid_, _value_, _world_ and _destWorld_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the number of times a player has switched worlds.
+The WORLD column stores from what world the player switched.
+The DESTWORLD column stores to what world the player switched.
+
+## xp_gained
+This table holds info about players that gained exp. It has 3 columns (excluding the id column): _uuid_, _value_ and _world_. 
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the amount of xp that was gained.
+The WORLD column stores on what world the player gained xp.
+
 ***
 # Data not stored in Statz's database, but retrievable by Statz
