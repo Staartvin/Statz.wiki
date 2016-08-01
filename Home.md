@@ -4,3 +4,4 @@ See the sidebar for some useful links.
 
 For quick links:
 - To see a list of commands and permissions, [click here](https://github.com/Staartvin/Statz/wiki/Commands-and-Permissions).
+- For Developers, see [this API page](https://github.com/Staartvin/Statz/wiki/API).
