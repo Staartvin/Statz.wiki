@@ -9,7 +9,14 @@ Table of contents:
 
 Statz records a multitude of different datasets and arranges them in tables. For example, Statz has a table called 'statz_distance_travelled' that contains all info about the ways players travel. Every table will be discussed here. Every table consists of columns that hold specific info about an action. The identifier and info stored by each column vary over tables, but every table has at least an _id_ column that will track the changes across the table.
 
-## statz_blocks_broken
+## arrows_shot
+This table holds info about arrows that were shot by players. It has 4 columns (excluding the id column): _uuid_, _value_, _world_ and _forceShot_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the number of arrows a player has fired.   
+The WORLD column stores on what world the arrow was fired.  
+The FORCESHOT column stores in with what force the arrow was shot. This can be anything from 0.0 to 1.0.
+
+## blocks_broken
 This table holds all info about the blocks a player has broken. It has 5 columns (excluding the id column): _uuid_, _value_, _world_, _typeid_ and _datavalue_.  
 The UUID column stores, coincidentally, the UUID of the player.   
 The VALUE column stores the number of blocks that were broken for a specific block.   
@@ -19,23 +26,39 @@ Penultimately, the TYPEID column stores the id of the block that was broken. For
  
 Lastly, the DATAVALUE column stores the extra data that is sometimes associated with the broken block. For example, a torch does not have a data value, but wool (id 35) has a data value for each color (white wool has data value 0, while black wool has data value 15).
 
-## statz_blocks_placed
+## blocks_placed
 This table has exactly the same columns as **_statz_blocks_broken_**, but is associated with placed blocks instead of broken ones.
 
-## statz_damage_taken
+## buckets_emptied
+This table holds info about players that emptied buckets. It has 3 columns (excluding the id column): _uuid_, _value_  and _world_
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the amount of buckets a player has emptied.   
+The WORLD column stores on what world the bucket was emptied by the player.  
+
+## buckets_filled
+This table stores exactly the same things as **__buckets_emptied__**, but it is associated with buckets that were filled instead of emptied.
+
+## commands_performed
+This table stores the commands that were performed by players. It has 5 columns (excluding the id column): _uuid_, _value_, _world_, _command_ and _arguments_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the number of times a command was performed. 
+The WORLD column stores on what world the command was performed.
+The COMMAND column stores what command was performed. Together with the ARGUMENTS column, the whole argument syntax is provided. The COMMAND column only stores the first word (or letter) and the others words (arguments/parameters) are stored in the ARGUMENTS column. For example, when a player performs **/statz check Staartvin**, the COMMAND column will be filled by '/statz' and the ARGUMENTS column will store 'check Staartvin'.
+
+## damage_taken
 This table holds info about players that took damage in some way or form. It has 4 columns (excluding the id column): _uuid_, _value_, _world_ and _cause_.  
 The UUID column stores, coincidentally, the UUID of the player.   
 The VALUE column stores the amount of damage a player has taken.   
 The WORLD column stores on what world the damage was taken by the player.  
 The CAUSE column stores in what way the player was hurt. It can take any of the following forms: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html.
    
-## statz_deaths
+## deaths
 The deaths table is used to store info regarding the deaths of any player on the server. It has 3 columns (excluding the id column): _uuid_, _value_ and _world_.
 The UUID column stores, coincidentally, the UUID of the player.   
 The VALUE column stores how many times a player has died.
 The WORLD column stores on what world the player has died.
 
-## statz_distance_travelled
+## distance_travelled
 This table consists of data used to track the movement of players. It has 4 columns (excluding the id column): _uuid_, _value_, _world_ and _moveType_.  
 The UUID column stores, coincidentally, the UUID of the player.   
 The VALUE column stores how far a player has travelled.
@@ -49,8 +72,76 @@ The MOVETYPE column stores in what way the player travelled. This can either be:
 * HORSE
 * HORSE IN MINECART
 
+## eggs_thrown
+This table holds info about players that threw eggs. It has 3 columns (excluding the id column): _uuid_, _value_ and _world_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the number of eggs a player has thrown.
+The WORLD column stores on what world the egg was thrown.
 
+## entered_beds
+This table stores when a player went to sleep. It has 3 columns (excluding the id column): _uuid_, _value_ and _world_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the number of times a player went to bed.
+The WORLD column stores on what world the player went to sleep. 
 
+## food_eaten
+This table holds info about what players have eaten. It has 4 columns (excluding the id column): _uuid_, _value_, _world_ and _foodEaten_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the number of times a player has eaten a specific food item.
+The WORLD column stores on what world the food was omnomnom'd.
+The FOODEATEN column stores what food item was digested. 
+
+## items_caught
+This table holds info about players that caught some item while fishing. It has 4 columns (excluding the id column): _uuid_, _value_, _world_ and _caught_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the number of times a player caught a specific item. 
+The WORLD column stores on what world the item was caught.
+The CAUGHT column stores what item was caught. (A written book, a certain fish species, an old bottle of liquor, an old boot, etc.)
+
+## items_crafted
+This table holds info about players that crafted something. It has 4 columns (excluding the id column): _uuid_, _value_, _world_ and _item_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the number of times a player crafted a specific item. 
+The WORLD column stores on what world the item was crafted.
+The ITEM column stores what was exactly crafted.
+
+## items_dropped
+This table holds info about players that dropped something. It has 4 columns (excluding the id column): _uuid_, _value_, _world_ and _item_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the number of times a player dropped a specific item. 
+The WORLD column stores on what world the item was dropped.
+The ITEM column stores what was exactly dropped.
+
+## items_picked_up
+This table holds info about players that picked up something. It has 4 columns (excluding the id column): _uuid_, _value_, _world_ and _item_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the number of times a player picked up a specific item. 
+The WORLD column stores on what world the item was picked up.
+The ITEM column stores what was exactly picked up.
+
+## joins
+This table holds info about players that joined the server. It has 2 columns (excluding the id column): _uuid_ and _value_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the number of times a player has joined the server.
+
+## kills_mobs
+This table holds info about players that killed a mob. It has 4 columns (excluding the id column): _uuid_, _value_, _world_ and _mob_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the number of times a player killed a specific mob.
+The WORLD column stores on what world the mob was killed.
+The MOB column stores what mob was killed by the player.
+
+## kills_players
+This table holds info about players that killed other players. It has 4 columns (excluding the id column): _uuid_, _value_, _world_ and _playerKilled_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The VALUE column stores the number of times a player killed another player.
+The WORLD column stores on what world the other player was killed.
+The MOB column stores what other player was killed by the player.
+
+## players
+This table holds info about the name and UUID of a player. It has 2 columns (excluding the id column): _uuid_ and _playerName_.  
+The UUID column stores, coincidentally, the UUID of the player.   
+The PLAYERNAME column stores the name of the player (with a specific UUID) when it joined the server.
 
 ***
 # Data not stored in Statz's database, but retrievable by Statz
