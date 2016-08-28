@@ -12,7 +12,7 @@ Triangle brackets ('<' and '>') denote required arguments.
 
 ***
 # Permissions
-* _statz.list_ - This permission is automatically given to all players. It allows a player to perform **/statz check**.
+* _statz.list_ - This permission is automatically given to all players. It allows a player to perform **/statz list**.
 * _statz.help_ - This permission allows players to perform **/statz help** and is automatically awarded to all players.
 * _statz.hooks_ - To be able to perform **/statz hooks**, you'll need this permission. By default, only OP's have this permission.
 * _statz.transfer.sqlite_ - To be able to perform transfers with **/statz transfer**, you'll need this command. By default, only OP's get this permission.
