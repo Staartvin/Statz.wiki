@@ -15,7 +15,7 @@ First, you'll have to get the API class of Statz:
 
 Now, you can either choose to use the _getTotalOf()_ method to obtain a total value of a stat. You can also get the total amount of a stat per world. Examples of using _getTotalOf()_ are when you want to get the total number of votes of player, regardless of the world he voted on, or the total number of mob kills of a player on one specific world.
 
-To use this method, you'll need to provide a _PlayerStat_, a _UUID_ of the player and a specific _worldName_. If you don't care about the world, you can just leave this as **null**. **If Statz does not have to requested data, it will return null.**
+To use this method, you'll need to provide a _PlayerStat_, a _UUID_ of the player and a specific _worldName_. If you don't care about the world, you can just leave this as **null**. **If Statz does not have the requested data, it will return null.**
 
 For example, to get the total amount of votes regardless of the world:
 
