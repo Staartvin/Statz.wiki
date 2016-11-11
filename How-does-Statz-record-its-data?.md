@@ -243,13 +243,13 @@ Statz can track all data of Stats 3 and also import data from Stats 3 (see **/st
 ### UltimateCore
 Statz tracks whether players are AFK.
 
-## Vault
+### Vault
 Statz uses Vault to connect to permissions plugins and economy plugins, hence it can check for permissions and for money of a player.
 
-## WorldGuard
+### WorldGuard
 Statz can track in what region a player currently resides
 
-## GriefPrevention
+### GriefPrevention
 Statz tracks a few things:
 - Number of claims of a player
 - Number of claimed blocks of a player
