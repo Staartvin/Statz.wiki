@@ -57,9 +57,6 @@ This image shows 4 rows with a number of columns. In this table, there are 5 col
 
 Let's give an example. Let's assume Statz has just updated the FOOD_EATEN statistic of a few players. We want to get the number of apples a player has eaten on world 'foodWorld'. We can perform the following code:
 
-` 
-// Just a comment
-
     List<PlayerInfo> playerInfos = event.getUpdatedInfo(PlayerStat.FOOD_EATEN);
 		
 		for (PlayerInfo playerInfo: playerInfos) {
@@ -72,7 +69,7 @@ Let's give an example. Let's assume Statz has just updated the FOOD_EATEN statis
 			
 			System.out.println("Player " + playerInfo.getUUID() + " has now eaten " + totalValue + " apples!");
 		}
-`
+
 
 Every statistic has its own table and so I appeal to you to see the structure of each table of every statistic [here](https://github.com/Staartvin/Statz/wiki/How-does-Statz-record-its-data%3F#data-stored-in-statzs-database).
 
@@ -96,4 +93,4 @@ This method returns the exact queries that were sent to the database. In this wa
 			
 			System.out.println("Player " + playerInfo.getUUID() + " has now eaten " + totalValue + " apples!");
 		}
-	}`
+	}
