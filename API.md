@@ -75,3 +75,26 @@ Let's give an example. Let's assume Statz has just updated the FOOD_EATEN statis
 `
 
 Every statistic has its own table and so I appeal to you to see the structure of each table of every statistic [here](https://github.com/Staartvin/Statz/wiki/How-does-Statz-record-its-data%3F#data-stored-in-statzs-database).
+
+### Method 2: getUpdatedQueries(PlayerStat)
+This method returns the exact queries that were sent to the database. In this way, you can fiddle yourself with the given data in a raw format and can see what the incremental changes (update value) are instead of just the absolute change (final value). I will not go into detail on how to read data from these queries, but I will provide a final example on how to listen to an UpdateDataEvent below.
+
+
+### Final example: How to set up your listener
+`
+@EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
+	public void onUpdateDateEvent(final UpdateDataEvent event) {
+
+		List<PlayerInfo> playerInfos = event.getUpdatedInfo(PlayerStat.FOOD_EATEN);
+		
+		for (PlayerInfo playerInfo: playerInfos) {
+			// Incorrect PlayerInfo object.
+			if (playerInfo == null || !playerInfo.isValid()) {
+				return;
+			}
+			
+			double totalValue = playerInfo.getTotalValue(new RowRequirement("foodEaten", "APPLE"), new RowRequirement("world", "foodWorld"));
+			
+			System.out.println("Player " + playerInfo.getUUID() + " has now eaten " + totalValue + " apples!");
+		}
+	}`
