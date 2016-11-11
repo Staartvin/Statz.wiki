@@ -1,6 +1,6 @@
 # Developer's API
 You're probably a developer and you want to know how Statz works and how to obtain data from Statz through its API.
-It's actually very easy. There are two methods that you can use to obtain info from players via Stats.
+It's actually very easy. There are two methods that you can use to obtain info from players via Statz.
 
 ## The Javadoc can be found [here](http://62.131.38.74:8080/job/Statz/javadoc/).
 
