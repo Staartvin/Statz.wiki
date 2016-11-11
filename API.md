@@ -49,11 +49,14 @@ As of Statz 1.3.3.2, Statz will fire an event ('UpdateDataEvent') when data chan
 When the UpdateDataEvent is fired, it allows you, as a developer, to obtain the freshly updated data that has been sent to the database. To retrieve the data, you should create a listener, like normal, and listen for the UpdateDataEvent (in me.staartvin.statz.api.events package). The getUpdatedInfo() method asks for one parameter, namely the stat type. Since updates its database in bulk, it will send a lot of data simultaneously, hence you need a way to sort this data. You can retrieve updated data based on the PlayerStat. This method will return a list of PlayerInfo objects that might look confusing to you. Read on to learn more.
 
 ### PlayerInfo object
-The PlayerInfo class represents data from the database in almost the same way as a relational database would. Here is an example of the DISTANCE_TRAVELLED table: ![Example of database entries](https://cdn.pbrd.co/images/pXxSMl7di.png). This image shows 4 rows with a number of columns. In this table, there are 5 columns; **ID**, **UUID**, **VALUE**, **WORLD** and **MOVETYPE**. A PlayerInfo object represents this table in a more programmatical way. You can use getRow(rowNumber) to get a specific row number and getValue(rowNumber, columnName) to get the specific value of a certain column in a certain row. You can also use getTotalValue(RowRequirements) to get very detailed and specific information.
+The PlayerInfo class represents data from the database in almost the same way as a relational database would. Here is an example of the DISTANCE_TRAVELLED table: ![Example of database entries](https://cdn.pbrd.co/images/pXxSMl7di.png). 
+
+This image shows 4 rows with a number of columns. In this table, there are 5 columns; **ID**, **UUID**, **VALUE**, **WORLD** and **MOVETYPE**. A PlayerInfo object represents this table in a more programmatical way. You can use getRow(rowNumber) to get a specific row number and getValue(rowNumber, columnName) to get the specific value of a certain column in a certain row. You can also use getTotalValue(RowRequirements) to get very detailed and specific information.
 
 Let's give an example. Let's assume Statz has just updated the FOOD_EATEN statistic of a few players. We want to get the number of apples a player has eaten on world 'foodWorld'. We can perform the following code:
 
-`List<PlayerInfo> playerInfos = event.getUpdatedInfo(PlayerStat.FOOD_EATEN);
+`
+List<PlayerInfo> playerInfos = event.getUpdatedInfo(PlayerStat.FOOD_EATEN);
 		
 		for (PlayerInfo playerInfo: playerInfos) {
 			// Incorrect PlayerInfo object.
@@ -65,6 +68,6 @@ Let's give an example. Let's assume Statz has just updated the FOOD_EATEN statis
 			
 			System.out.println("Player " + playerInfo.getUUID() + " has now eaten " + totalValue + " apples!");
 		}
-
-
 `
+
+Every statistic has its own table and so I appeal to you to see the structure of each table of every statistic [here](https://github.com/Staartvin/Statz/wiki/How-does-Statz-record-its-data%3F#data-stored-in-statzs-database).
