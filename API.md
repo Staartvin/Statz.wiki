@@ -57,9 +57,10 @@ This image shows 4 rows with a number of columns. In this table, there are 5 col
 
 Let's give an example. Let's assume Statz has just updated the FOOD_EATEN statistic of a few players. We want to get the number of apples a player has eaten on world 'foodWorld'. We can perform the following code:
 
-` // Just a comment
+` 
+// Just a comment
 
-List<PlayerInfo> playerInfos = event.getUpdatedInfo(PlayerStat.FOOD_EATEN);
+ List<PlayerInfo> playerInfos = event.getUpdatedInfo(PlayerStat.FOOD_EATEN);
 		
 		for (PlayerInfo playerInfo: playerInfos) {
 			// Incorrect PlayerInfo object.
