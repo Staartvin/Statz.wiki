@@ -59,7 +59,7 @@ Let's give an example. Let's assume Statz has just updated the FOOD_EATEN statis
 
 ` // Just a comment
 
-                List<PlayerInfo> playerInfos = event.getUpdatedInfo(PlayerStat.FOOD_EATEN);
+List<PlayerInfo> playerInfos = event.getUpdatedInfo(PlayerStat.FOOD_EATEN);
 		
 		for (PlayerInfo playerInfo: playerInfos) {
 			// Incorrect PlayerInfo object.
