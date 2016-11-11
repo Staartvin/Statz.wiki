@@ -204,3 +204,54 @@ The WORLD column stores on what world the player gained xp.
 
 ***
 # Data not stored in Statz's database, but retrievable by Statz
+Besides storing a lot of information of players, Statz also manages data connection between other third-party plugins.
+
+### MCMMO
+Statz tracks the level of each individual skill for every player and their total power level.
+
+### AcidIsland
+Statz tracks island level of each player.
+
+### ASkyBlock
+Much like AcidIsland, Statz tracks island level of each player.
+
+### AFKTerminator
+Statz can check whether a player is AFK according to AFKTerminator
+
+### EssentialsX
+Statz tracks whether a player is AFK (according to EssentialsX) and the (estimated) geo-location of their IP.
+
+### Factions
+Statz can track the faction power of each player in a faction.
+
+### Jobs
+Statz tracks multiple things:
+- Current points in a job
+- Total points across all jobs
+- Current XP in a current job
+- Current level of a specific job
+
+### OnTime
+Statz tracks play time of a player
+
+### RoyalCommands
+Statz can track whether a player is AFK.
+
+### Stats 3
+Statz can track all data of Stats 3 and also import data from Stats 3 (see **/statz migrate**).
+
+### UltimateCore
+Statz tracks whether players are AFK.
+
+## Vault
+Statz uses Vault to connect to permissions plugins and economy plugins, hence it can check for permissions and for money of a player.
+
+## WorldGuard
+Statz can track in what region a player currently resides
+
+## GriefPrevention
+Statz tracks a few things:
+- Number of claims of a player
+- Number of claimed blocks of a player
+- Number of remaining blocks a player can still claim
+- Number of bonus blocks a player is allowed to claim
