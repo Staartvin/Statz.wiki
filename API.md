@@ -38,7 +38,7 @@ To obtain the amount of cows a player killed on world 'Lala', we'll have to run 
     Double totalCowsKilled = api.getSpecificData(PlayerStat.MOBS_KILLS, UUID.fromString("c5f39a1d-3786-46a7-8953-d4efabf8880d"), new RowRequirement("mob", "COW"), new RowRequirement("world", "Lala"));
     
 
-Each RowRequirement has two inputs; the first is the name of the column in the database (you can find the columns in the .db file in the _/plugins/Statz/_ folder), the second is the value it needs to have. The first RowRequirement says that we only want to count the data that has value *COW* for column *mob*. The second RowRequirement tells Statz to only look for data that also has value *Lala* for column *world*. Both these conditions need to be met.
+Each RowRequirement has two inputs; the first is the name of the column in the database (you can find the different column names [here](https://github.com/Staartvin/Statz/wiki/How-does-Statz-record-its-data%3F)), the second is the value it needs to have. The first RowRequirement says that we only want to count the data that has value *COW* for column *mob*. The second RowRequirement tells Statz to only look for data that also has value *Lala* for column *world*. Both these conditions need to be met.
 
 ***
 
