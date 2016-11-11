@@ -232,7 +232,7 @@ Statz tracks multiple things:
 - Current level of a specific job
 
 ### OnTime
-Statz tracks play time of a player
+Statz tracks play time of a player.
 
 ### RoyalCommands
 Statz can track whether a player is AFK.
