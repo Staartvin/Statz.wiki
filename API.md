@@ -50,6 +50,7 @@ When the UpdateDataEvent is fired, it allows you, as a developer, to obtain the 
 
 ### PlayerInfo object
 The PlayerInfo class represents data from the database in almost the same way as a relational database would. Here is an example of the DISTANCE_TRAVELLED table: 
+
 ![Example of database entries](https://cdn.pbrd.co/images/pXxSMl7di.png). 
 
 This image shows 4 rows with a number of columns. In this table, there are 5 columns; **ID**, **UUID**, **VALUE**, **WORLD** and **MOVETYPE**. A PlayerInfo object represents this table in a more programmatical way. You can use getRow(rowNumber) to get a specific row number and getValue(rowNumber, columnName) to get the specific value of a certain column in a certain row. You can also use getTotalValue(RowRequirements) to get very detailed and specific information.
