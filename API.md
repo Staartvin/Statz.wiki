@@ -82,6 +82,7 @@ This method returns the exact queries that were sent to the database. In this wa
 
 ### Final example: How to set up your listener
 ` // Comment
+
     @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
 	public void onUpdateDateEvent(final UpdateDataEvent event) {
 
