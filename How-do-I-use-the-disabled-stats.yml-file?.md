@@ -1,5 +1,5 @@
 # What is it and why is it useful?
-The disabled-stats.yml allows you to disable any statistic in under specific circumstances. For example, you can disable the tracking of kills in a certain _WorldGuard_ arena or in a _GriefPrevention _claim. As of now, these 'scenarios' are supported:
+The disabled-stats.yml allows you to disable any statistic in under specific circumstances. For example, you can disable the tracking of kills in a certain _WorldGuard_ arena or in a _GriefPrevention_ claim. As of now, these 'scenarios' are supported:
 
 - WorldGuard regions: disable a statistic in a WorldGuard region
 - GriefPrevention claims: disable a statistic in the claim of any user.
