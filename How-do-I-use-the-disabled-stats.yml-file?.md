@@ -16,3 +16,5 @@ To configure the disabled-stats.yml, you can use any file editor. Each statistic
 ![Example of config file](https://cdn.pbrd.co/images/2DCBN8e7C.png)
 
 The image shows an example of how you can define WorldGuard regions and GriefPrevention claims. A WorldGuard region needs a region name, so Statz can check whether the player is in that region. The GriefPrevention claim needs a UUID of a player to check whether a random player is in the claim of the player the UUID corresponds to.
+
+You can see that the DISTANCE_TRAVELLED stat will not be updated whenever a player is in a WorldGuard region called 'TestRegion' or 'Lala'. Similarly, this stat will not be updated whenever a player is in the GriefPrevention claim area that corresponds to one of those UUIDs.
