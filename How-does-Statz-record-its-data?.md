@@ -71,6 +71,7 @@ The MOVETYPE column stores in what way the player travelled. This can either be:
 * PIG IN MINECART
 * HORSE
 * HORSE IN MINECART
+* FLY WITH ELYTRA
 
 ## eggs_thrown
 This table holds info about players that threw eggs. It has 3 columns (excluding the id column): _uuid_, _value_ and _world_.  
@@ -125,11 +126,12 @@ The UUID column stores, coincidentally, the UUID of the player.
 The VALUE column stores the number of times a player has joined the server.
 
 ## kills_mobs
-This table holds info about players that killed a mob. It has 4 columns (excluding the id column): _uuid_, _value_, _world_ and _mob_.  
+This table holds info about players that killed a mob. It has 5 columns (excluding the id column): _uuid_, _value_, _world_, _mob_ and _weapon_.  
 The UUID column stores, coincidentally, the UUID of the player.   
 The VALUE column stores the number of times a player killed a specific mob.
 The WORLD column stores on what world the mob was killed.
 The MOB column stores what mob was killed by the player.
+the WEAPON column stores what weapon was used to kill the mob.
 
 ## kills_players
 This table holds info about players that killed other players. It has 4 columns (excluding the id column): _uuid_, _value_, _world_ and _playerKilled_.  
