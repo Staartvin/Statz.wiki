@@ -13,7 +13,7 @@ For more info on how to set this up, read on!
 # How to configure the file?
 To configure the disabled-stats.yml, you can use any file editor. Each statistic can be specified only once, but for more than one scenario's simultaneously. Let's take a look at a sample file:
 
-![Example of config file](https://cdn.pbrd.co/images/2DCBN8e7C.png)
+![Example of config file](https://i.imgur.com/h5ibohD.png)
 
 The image shows an example of how you can define WorldGuard regions and GriefPrevention claims. A WorldGuard region needs a region name, so Statz can check whether the player is in that region. The GriefPrevention claim needs a UUID of a player to check whether a random player is in the claim of the player the UUID corresponds to.
 
