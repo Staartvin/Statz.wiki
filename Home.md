@@ -1,1 +1,1 @@
-This wiki is not maintained. For the new wiki, visit statz.staartvin.com!
+# This wiki is not maintained anymore. For the new wiki, visit [statz.staartvin.com](statz.staartvin.com)!
